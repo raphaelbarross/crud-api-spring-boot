@@ -98,6 +98,8 @@ http://localhost:8080
 ##  Demonstração
 
 <img width="1919" height="491" alt="image" src="https://github.com/user-attachments/assets/b8f37d0a-2694-4915-b31c-09001b822196" />
+
+---
 <img width="1593" height="791" alt="image" src="https://github.com/user-attachments/assets/07a9a3f4-efc4-408a-8efe-801f510582ec" />
 
 
